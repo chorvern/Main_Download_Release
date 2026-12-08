@@ -1,8 +1,21 @@
 {
   "schema_version": 2,
   "app_id": "cv_tools_download",
-  "updated_at": "2026-12-08T06:58:13Z",
+  "updated_at": "2026-12-08T07:02:38Z",
   "licenses": {
+    "7087d02c85f09470f20804526b80d75ddd9c1ebb54d1f45eee233e57bb6f8133": {
+      "key_hint": "CVDL-****-****-****-GRCN",
+      "customer": "Frian",
+      "plan": "Pro",
+      "status": "active",
+      "created_at": "2026-12-08T07:02:36Z",
+      "expires_at": "2027-01-07T07:02:36Z",
+      "hwid_hash": "",
+      "max_devices": 10,
+      "active_devices": [],
+      "note": "Test",
+      "sig": "FW2/sN2kwotY/jPF0IdAMLpBKPQpefbAkAthyZVnKnSY4WFDd8KH5N71PXMysrev/5cIifu6gJxghJ6RJwZaAw=="
+    },
     "41d1dcbd06b85fb3d2f4483ee1cc91d626ba6298d09026592dd67610304f63ab": {
       "key_hint": "CVDL-****-****-****-9SEH",
       "customer": "Bong Thnom",
