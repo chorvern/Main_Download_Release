@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "app_id": "cv_tools_download",
+  "updated_at": "2026-12-08T05:46:26Z",
+  "licenses": {
+    "f353de044b164a542b486866b44ee3f657c8792c497ade341f5497bfc8569bdf": {
+      "key_hint": "CVDL-****-****-****-XGTU",
+      "customer": "Admin",
+      "plan": "VIP",
+      "status": "active",
+      "created_at": "2026-12-08T05:46:21Z",
+      "expires_at": "",
+      "hwid_hash": "",
+      "max_devices": 5,
+      "active_devices": [],
+      "note": "Admin Test",
+      "sig": "CXt3Bbo8SYCuVbCqkrntMNt/Aw9ocqgCQ2CfTp7CYFe20Z2DmJ6YGKxR7KBBbMlVdMN8Ey7imr13GcY78135Ag=="
+    }
+  },
+  "blocked_devices": {}
+}
