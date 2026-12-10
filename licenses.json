@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "app_id": "cv_tools_download",
-  "updated_at": "2026-12-08T07:02:38Z",
+  "updated_at": "2026-12-10T02:24:21Z",
   "licenses": {
     "7087d02c85f09470f20804526b80d75ddd9c1ebb54d1f45eee233e57bb6f8133": {
       "key_hint": "CVDL-****-****-****-GRCN",
@@ -10,11 +10,12 @@
       "status": "active",
       "created_at": "2026-12-08T07:02:36Z",
       "expires_at": "2027-01-07T07:02:36Z",
+      "duration_days": 0,
       "hwid_hash": "",
       "max_devices": 10,
       "active_devices": [],
       "note": "Test",
-      "sig": "FW2/sN2kwotY/jPF0IdAMLpBKPQpefbAkAthyZVnKnSY4WFDd8KH5N71PXMysrev/5cIifu6gJxghJ6RJwZaAw=="
+      "sig": "OozziTbjF8rKDd1DF4nATvjK/hbF0lb3hJUnZZ+BhOpPm68WsKkqQn+PSZnt1xjAWHhlQiiTgQq9aSWK0ahdCg=="
     },
     "41d1dcbd06b85fb3d2f4483ee1cc91d626ba6298d09026592dd67610304f63ab": {
       "key_hint": "CVDL-****-****-****-9SEH",
@@ -23,11 +24,12 @@
       "status": "active",
       "created_at": "2026-12-08T06:56:32Z",
       "expires_at": "",
+      "duration_days": 0,
       "hwid_hash": "",
       "max_devices": 5,
       "active_devices": [],
       "note": "Test",
-      "sig": "325o0EMjiPSm6CU0X18F3SeDAkJOGTHrWp+cAZMHpTHolhnnTpTa4FlDSBjEVxClsif+WAmnKq6oXjYwNYNJBQ=="
+      "sig": "CvqjMtMfHfWgPMerG5BqmWuoeDydZaeXmaCPLBqeboAwgccwqpsvTvaGdp6ivre/oyE8zSmjvSRS0BvEHDSdDg=="
     },
     "f353de044b164a542b486866b44ee3f657c8792c497ade341f5497bfc8569bdf": {
       "key_hint": "CVDL-****-****-****-XGTU",
@@ -36,6 +38,7 @@
       "status": "active",
       "created_at": "2026-12-08T05:46:21Z",
       "expires_at": "",
+      "duration_days": 0,
       "hwid_hash": "",
       "max_devices": 5,
       "active_devices": [
@@ -43,7 +46,7 @@
         "93254f7098d63c7930aec803f03cbfa1356ec30bccc030269905d88a5dc79d04"
       ],
       "note": "Admin Test",
-      "sig": "ZUbU5jSlHKTYy8+UkJK7r1ulADefSva0f/StZz2JMEtCKlrFV0+Ib1OrqBJR9+heeBTuDruak254VQYop6CnDQ=="
+      "sig": "/FmRLjvqMrqW8TyYKu/XJIwto/neEFMLg2IFim9S2N7p12NitgnyOYbE321e479s0mhe2hdEWJ91UmnUk3A0Bw=="
     }
   },
   "blocked_devices": {}
