@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "app_id": "cv_tools_download",
-  "updated_at": "2026-12-10T02:44:46Z",
+  "updated_at": "2026-12-10T02:45:36Z",
   "licenses": {
     "7087d02c85f09470f20804526b80d75ddd9c1ebb54d1f45eee233e57bb6f8133": {
       "key_hint": "CVDL-****-****-****-GRCN",
@@ -21,7 +21,7 @@
       "key_hint": "CVDL-****-****-****-9SEH",
       "customer": "Bong Thnom",
       "plan": "VIP",
-      "status": "active",
+      "status": "revoked",
       "created_at": "2026-12-08T06:56:32Z",
       "expires_at": "",
       "duration_days": 0,
@@ -29,7 +29,7 @@
       "max_devices": 5,
       "active_devices": [],
       "note": "Test",
-      "sig": "CvqjMtMfHfWgPMerG5BqmWuoeDydZaeXmaCPLBqeboAwgccwqpsvTvaGdp6ivre/oyE8zSmjvSRS0BvEHDSdDg=="
+      "sig": "/0u+qE/OHBoj3BBM88l/9mscVbd2tiO+rN+Nf/f1uEXYUHzi38vCyiX22EhbE9xU98/5HaCry2wC/V6yN/1pCw=="
     },
     "f353de044b164a542b486866b44ee3f657c8792c497ade341f5497bfc8569bdf": {
       "key_hint": "CVDL-****-****-****-XGTU",
