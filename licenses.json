@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "app_id": "cv_tools_download",
-  "updated_at": "2026-12-10T04:25:08Z",
+  "updated_at": "2026-12-10T04:32:15Z",
   "licenses": {
     "7087d02c85f09470f20804526b80d75ddd9c1ebb54d1f45eee233e57bb6f8133": {
       "key_hint": "CVDL-****-****-****-GRCN",
@@ -35,7 +35,7 @@
       "key_hint": "CVDL-****-****-****-XGTU",
       "customer": "Admin",
       "plan": "VIP",
-      "status": "active",
+      "status": "revoked",
       "created_at": "2026-12-08T05:46:21Z",
       "expires_at": "",
       "duration_days": 0,
@@ -46,7 +46,7 @@
         "93254f7098d63c7930aec803f03cbfa1356ec30bccc030269905d88a5dc79d04"
       ],
       "note": "Admin Test",
-      "sig": "/FmRLjvqMrqW8TyYKu/XJIwto/neEFMLg2IFim9S2N7p12NitgnyOYbE321e479s0mhe2hdEWJ91UmnUk3A0Bw=="
+      "sig": "SsOscy/56BI10gGfWz9b280WYCs/QdQ4c5O42QN80SRWKJ66dI4XgegMz46H+JXYicjNATqRgislpdgjWEK2Bw=="
     }
   },
   "blocked_devices": {}
