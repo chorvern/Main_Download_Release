@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "app_id": "cv_tools_download",
-  "updated_at": "2026-12-13T12:46:23Z",
+  "updated_at": "2026-12-13T12:47:08Z",
   "licenses": {
     "7087d02c85f09470f20804526b80d75ddd9c1ebb54d1f45eee233e57bb6f8133": {
       "key_hint": "CVDL-****-****-****-GRCN",
@@ -52,7 +52,7 @@
       "key_hint": "CVDL-****-****-****-4CD5",
       "customer": "DESKTOP-KREEB89 (PU CV)",
       "plan": "Trial",
-      "status": "revoked",
+      "status": "active",
       "created_at": "2026-12-13T12:35:45Z",
       "expires_at": "2026-12-20T12:35:45Z",
       "duration_days": 7,
@@ -62,7 +62,7 @@
         "43594a3c90a076fd6286deae62f02625b49e2d1d5b08a6e62f9145f605b47632"
       ],
       "note": "Auto-issued 7-day Trial",
-      "sig": "Z8ytMyeRIvybnj/qen4hH0AKHt3DKXOg4nGLJQC4M6AZ92j/KJTUVX/64xXZ2p9ZOgC+gGLZtGRECBIhobxgBQ=="
+      "sig": "4ufJREeetSqUmLMLJf/DSTKpEnuajuN9LE6JgOrJxIKAZXOhtOMIuYtt7vwOJGspmREq2NOTgo3cOPg5vSSzAA=="
     }
   },
   "blocked_devices": {}
