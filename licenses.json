@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "app_id": "cv_tools_download",
-  "updated_at": "2026-12-13T12:47:08Z",
+  "updated_at": "2026-12-13T13:19:23Z",
   "licenses": {
     "7087d02c85f09470f20804526b80d75ddd9c1ebb54d1f45eee233e57bb6f8133": {
       "key_hint": "CVDL-****-****-****-GRCN",
@@ -26,10 +26,12 @@
       "expires_at": "",
       "duration_days": 0,
       "hwid_hash": "",
-      "max_devices": 5,
-      "active_devices": [],
+      "max_devices": 1,
+      "active_devices": [
+        "b7c7b6ffa0c92268570b3efdadadb7c0883f95c78d0225822ece4f678b156fc3"
+      ],
       "note": "Test",
-      "sig": "CvqjMtMfHfWgPMerG5BqmWuoeDydZaeXmaCPLBqeboAwgccwqpsvTvaGdp6ivre/oyE8zSmjvSRS0BvEHDSdDg=="
+      "sig": "6wlG/kxTwofPGo/1QiueNMvk7dz5m6yefluYDcZLKUEtzEUgG8zXkqje8IrgGHmQT5G70ia5vE3TpmE/ENQCDQ=="
     },
     "f353de044b164a542b486866b44ee3f657c8792c497ade341f5497bfc8569bdf": {
       "key_hint": "CVDL-****-****-****-XGTU",
