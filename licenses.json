@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "app_id": "cv_tools_download",
-  "updated_at": "2026-12-10T04:35:04Z",
+  "updated_at": "2026-12-13T12:35:45Z",
   "licenses": {
     "7087d02c85f09470f20804526b80d75ddd9c1ebb54d1f45eee233e57bb6f8133": {
       "key_hint": "CVDL-****-****-****-GRCN",
@@ -47,6 +47,22 @@
       ],
       "note": "Admin Test",
       "sig": "/FmRLjvqMrqW8TyYKu/XJIwto/neEFMLg2IFim9S2N7p12NitgnyOYbE321e479s0mhe2hdEWJ91UmnUk3A0Bw=="
+    },
+    "f7c954e8d5109e3931f4a981e0b612f495cd08538762fe3037535bb42c591930": {
+      "key_hint": "CVDL-****-****-****-4CD5",
+      "customer": "DESKTOP-KREEB89 (PU CV)",
+      "plan": "Trial",
+      "status": "active",
+      "created_at": "2026-12-13T12:35:45Z",
+      "expires_at": "2026-12-20T12:35:45Z",
+      "hwid_hash": "43594a3c90a076fd6286deae62f02625b49e2d1d5b08a6e62f9145f605b47632",
+      "max_devices": 1,
+      "active_devices": [
+        "43594a3c90a076fd6286deae62f02625b49e2d1d5b08a6e62f9145f605b47632"
+      ],
+      "duration_days": 7,
+      "note": "Auto-issued 7-day Trial",
+      "sig": "4ufJREeetSqUmLMLJf/DSTKpEnuajuN9LE6JgOrJxIKAZXOhtOMIuYtt7vwOJGspmREq2NOTgo3cOPg5vSSzAA=="
     }
   },
   "blocked_devices": {}
