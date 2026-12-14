@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "app_id": "cv_tools_download",
-  "updated_at": "2026-12-13T13:19:23Z",
+  "updated_at": "2026-12-14T10:53:36Z",
   "licenses": {
     "7087d02c85f09470f20804526b80d75ddd9c1ebb54d1f45eee233e57bb6f8133": {
       "key_hint": "CVDL-****-****-****-GRCN",
@@ -65,6 +65,22 @@
       ],
       "note": "Auto-issued 7-day Trial",
       "sig": "4ufJREeetSqUmLMLJf/DSTKpEnuajuN9LE6JgOrJxIKAZXOhtOMIuYtt7vwOJGspmREq2NOTgo3cOPg5vSSzAA=="
+    },
+    "ce8fe6632677ec0d5869ffb138b4d01179ac5311e5b51bb7f8e572d1dcd72d30": {
+      "key_hint": "CVDL-****-****-****-L4XA",
+      "customer": "DESKTOP-SVRRMEP (PH-PC)",
+      "plan": "Trial",
+      "status": "active",
+      "created_at": "2026-12-14T10:53:36Z",
+      "expires_at": "2026-12-21T10:53:36Z",
+      "hwid_hash": "56101bd82ff0e934be358533e62369e3e5e00024de141ffd961459474aae52ba",
+      "max_devices": 1,
+      "active_devices": [
+        "56101bd82ff0e934be358533e62369e3e5e00024de141ffd961459474aae52ba"
+      ],
+      "duration_days": 7,
+      "note": "Auto-issued 7-day Trial",
+      "sig": "3NS3WaWuFqJg2k+7IRGjHQRLvXrgGZ8GIoVo6i2HWj0G285ukTBvczv/X+n+e+O2OVIM3YDhUomXTuuijc5oCg=="
     }
   },
   "blocked_devices": {}
